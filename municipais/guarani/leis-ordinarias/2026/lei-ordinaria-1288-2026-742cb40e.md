@@ -19,11 +19,11 @@ baixado_em: 2026-10-15
 # LEI Nº 1.288 DE 13 DE OUTUBRO DE 2026
 
 LEI Nº 1.288 DE 13 DE OUTUBRO DE 2026
-―RATIFICA A ALTERAÇÃO, PELO MUNICÍPIO
+“RATIFICA A ALTERAÇÃO, PELO MUNICÍPIO
 DE GUARANI, DO CONTRATO DE CONSÓRCIO
 PÚBLICO DO CONSÓRCIO INTERMUNICIPAL
 DE SANEAMENTO BÁSICO DA ZONA DA
-MATA - CISAB ZONA DA MATA. ‖
+MATA - CISAB ZONA DA MATA. ”
 O Prefeito Municipal de Guarani, Minas Gerais, no uso e gozo de suas
 atribuições legais e regimentais, faz saber que o colendo e soberano
 plenário da Câmara Municipal aprovou e o Poder Executivo sanciona

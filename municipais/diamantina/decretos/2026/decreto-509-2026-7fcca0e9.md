@@ -28,7 +28,7 @@ seguinte redação:
 O Prefeito Municipal de Diamantina, no uso de suas atribuições
 legais conferidas pela Lei Orgânica Municipal;
 
-―II - REPRESENTANTES DAS ORGANIZAÇÕES CIVIS
+“II - REPRESENTANTES DAS ORGANIZAÇÕES CIVIS
 ORGANIZADAS:
 Representantes das Instituições de Longa Permanência:
 e) - Representantes do Conselho Metropolitano de Diamantina:
