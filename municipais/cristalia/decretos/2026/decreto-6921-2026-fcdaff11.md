@@ -28,11 +28,11 @@ DE DESPESAS E DÁ OUTRAS PROVIDÊNCIAS.
 
 PROCURADORIA GERAL DO MUNICÍPIO
 AUTORIZAÇÃO DA INEXIGIBILIDADE DE LICITAÇÃO Nº
-048/2026 - ART. 74, INCISO III, ALÍNEA ―F‖ DA LEI Nº
+048/2026 - ART. 74, INCISO III, ALÍNEA “F” DA LEI Nº
 14.133/21 –
 Objeto: Pagamento de inscrições de servidores públicos municipais
-para participação no curso: ―Regulamentação e Implementação do
-Sicx, Marketplace e Novas Formas de Contratação Pública‖,
+para participação no curso: “Regulamentação e Implementação do
+Sicx, Marketplace e Novas Formas de Contratação Pública”,
 promovido pelo Instituto de Desenvolvimento Público Plenum Brasil
 Ltda, a ser realizado entre os dias 22 e 23 de outubro de 2026, na
 cidade de Belo Horizonte, Minas Gerais, para atender às necessidades
